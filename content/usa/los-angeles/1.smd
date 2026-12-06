@@ -48,3 +48,66 @@ Two PCB badges (beta badge and final version) from SYCL 2026 will be loaned out 
 # RSVP
 
 To RSVP vote on this [Ziggit poll:](https://ziggit.dev/t/zig-day-la-1/18292)
+
+# Defer Report
+
+## Attendees
+
+- Albert
+- Jonathan
+- Gavin
+- Tristan
+- Jeff
+
+## Spotlights
+
+⚡ Albert
+
+Albert is a new Zig user and spent the day doing [Ziglings](https://codeberg.org/ziglings/exercises),
+which is a set of guided exercises for learning Zig.
+
+Albert was also the recipient of a [SYCL Badge](https://github.com/ZigEmbeddedGroup/sycl-badge) and Raspberry Pi Debug Probe loan from Jeff! We are excited to see what he comes up with at the next Zig Day LA!
+
+Albert is a Go user at work and is looking forward to
+learning some alternative error handling methods.
+
+⚡ Jonathan
+
+Jonathan brought his SYCL badge and an ESP32-S3-based project with a
+motor-driven audio mixer slider. His goal for the day
+was to read the potentiometer in the slider. He learned how peripherals are accessed in an embedded device and how to use `packed struct` and `@ptrFromInt` to represent memory-mapped-IO.
+
+⚡ Gavin
+
+Gavin was impressed by the amount of hardware projects people brought and left with a renewed interest in signal processing. Gavin is a student studying math.
+
+⚡ Tristan
+
+Tristan brought some RISC-V boards and spoke about the UEFI development he's been working on. He also demo'd his hardware SD card emulator he can control from a USB port.
+
+
+⚡ Jeff
+
+Jeff learned how to send bytes on a linux serial port
+and used it to change the frequency on his radio.
+
+## Photos
+
+![Conversation at beginning of day.](room.jpg "Three people sitting around indoor wooden conference table. Empty chairs along exterior of room. American flag in corner. Whiteboard in corner.")
+
+![Albert patriotically receiving SYCL badge loan.](albert.jpg "Albert holding SYCL badge box, standing next to American flag.")
+
+![Lunch from Kickin' Kolaches.](kolaches.jpg "Three kolaches in takeout box on outdoor table.")
+
+![Jeff's radio setup.](radio.jpg "Laptop and radio on wooden table connected by USB cable.")
+
+![Left to right: Gavin, Jonathan, Jeff](group-eod.jpg "Three people standing next to whiteboard with Zig Day LA #1 written on it.")
+
+
+## Cost
+
+|Description                 |Cost (USD)|Contributed By|
+|:---------------------------|---------:|-------------:|
+| Venue fee                  |  `70.00` |         Jeff |
+
+We try to keep the costs low, for a more sustainable event.
