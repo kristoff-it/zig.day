@@ -1,0 +1,98 @@
+---
+.title = "Kassel",
+// Announcement date
+.date = .date("2026-12-17T12:15:00+01:00"),
+.layout = "event.shtml",
+// You **MUST** increase 'version' if you edit the date, the duration or the
+// address of this event.
+.custom = {
+  "version": 1,
+  "start": "2027-02-13T09:30:00",
+  "duration": 8,
+  "address": "Holländische Straße 74, 34127 Kassel", 
+  "latitude": "51.3271388019664",
+  "longitude": "9.50070809049308",
+},
+---
+
+We will meet in the [Bürgerhaus Philipp-Scheidemann-Haus](https://www.kassel.de/buerger/kunst_und_kultur/kultur-vor-ort/buergerhaeuser/buergerhaeuser/buergerhaus-philipp-scheidemann-haus.php)
+in Kassel. **The room 13 is reserved for the event** and has space for up to 20
+people.
+
+# Code of conduct
+
+1. We are not interested in participants that are right-wingers,
+   nazis, fascists, transphobes, homophobes, racists, harassers, abusers,
+   white-supremacists, misogynists or capitalists. This list is NOT
+   exhaustive. Be gone!
+2. This is a human-made, handcrafted code event where ethics matters. The usage
+   of LLM/"AI" tooling such as Claude, CoPilot, Cursor, ChatGPT, etc, as well
+   as discussions about such are not welcome. This list is NOT exhaustive, and
+   applies to coding and discussions too.
+3. We welcome all creatures and we are excellent to each other. Attributes of
+   other creatures do not matter! We except creatures as they are, as they were
+   and as they will be.
+
+Breaches with the code of conduct will result in an immediate exclusion from
+the event and all following events.
+
+# Goals for the day
+
+The primary goal is learning and sharing knowledge!
+You should be able to finish the day taking away a novel concept about Zig or
+systems programming.
+
+This can be done in various ways, here is a non-exhaustive list:
+
+- Free-form building software collaboratively
+- Learning a fun and intriguing thing about Zig
+- Discuss the relatively new IO interface, or the current state of Zig
+- Work in pair or mob on an existing Zig project
+- Explore the documentation and read the standard library source code
+- Sharing what was built and learnt with the participants
+- And of course https://zig.day/about/
+
+All the participants are encouraged to learn Zig if they are new to the
+language, or mentor newcomers if they are already proficient with the language.
+
+# What to expect
+
+- 09:30 - 10:00: gathering and chit-chat
+- 10:00 - 10:30: explain projects, form groups, setup workstations
+- 10:30 - 12:30: build amazing stuff - sky is the limit
+- 12:30 - 14:00: lunch break
+- 14:00 - 16:00: build amazing stuff (continued)
+- 16:00 - 17:00: show others what you built and what you learnt
+- afterwards we can order more food and continue working on the projects
+
+If you live in or close to Kassel or if you want to spend a weekend in here,
+come and visit us! We are a welcoming group of developers where humans, people
+like you and me come first!
+
+_**This Zig Day also follows the [CCC’s declaration of incompatibility](https://www.ccc.de/en/club/unvereinbarkeitserklaerung-des-ccc)
+. In this way, we are guided by the principle [all creatures are welcome](https://www.ccc.de/en/updates/2016/a-reminder-to-be-excellent-to-each-other) -
+every living being is welcome, regardless of their attributes.**_
+
+We can order food together, because besides of the location, there is no
+sponsor for the event. Kassel has good food to offer, including a lot of vegan
+options.
+
+- Barrier-free access to the room
+- Paid parking spaces nearby
+- The room can be arranged in various ways
+- The room can be darkened
+
+Bring your laptop and any other hardware required for your project, if you
+want to work on it together. Internet connection via WiFi is available.
+
+# RSVP
+
+Sign up to the event via an email to zigday@lukasrotermund.de.
+
+# Organizer
+
+## Lukas Rotermund
+
+- **Email** : zigday@lukasrotermund.de
+- **Fediverse** : `@lukasrotermund@social.lukasrotermund.de`
+- **Matrix** : `@lukas:matrix.lukasrotermund.de`
